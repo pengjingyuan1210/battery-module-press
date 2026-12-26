@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23080d0f'/%3E%3Cpath d='M16 5l11 11-11 11L5 16z' fill='none' stroke='%23a4b7b4'/%3E%3C/svg%3E" />
+    <title>锂电池模组堆叠挤压机 · 数字孪生演示</title>
+    <script type="module" crossorigin src="./assets/index-CVrHO-zZ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-SAZXTPPE.css">
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">P</div>
+        <div>
+          <span>POWERLINE AUTOMATION</span>
+          <strong>BM-STACK / 200T</strong>
+        </div>
+      </div>
+      <div class="system-status"><i></i> SYSTEM ONLINE</div>
+    </header>
+
+    <aside class="process-panel">
+      <div class="panel-title">
+        <span>WORK CYCLE</span>
+        <strong id="cycleCode">AUTO · 01</strong>
+      </div>
+      <div class="progress-track"><div id="progressBar"></div></div>
+
+      <ol class="steps" id="steps">
+        <li data-step="0"><b>01</b><div><span>模组上料</span><small>MODULE INFEED</small></div></li>
+        <li data-step="1"><b>02</b><div><span>定位夹紧</span><small>AUTO CLAMP</small></div></li>
+        <li data-step="2"><b>03</b><div><span>压力压合</span><small>PRESSING</small></div></li>
+        <li data-step="3"><b>04</b><div><span>回程卸料</span><small>RELEASE</small></div></li>
+      </ol>
+    </aside>
+
+    <aside class="telemetry">
+      <div class="telemetry-head">LIVE TELEMETRY</div>
+      <div class="metric"><span>主压力</span><strong id="pressure">0.0 <em>kN</em></strong></div>
+      <div class="metric"><span>压头行程</span><strong id="stroke">0.0 <em>mm</em></strong></div>
+      <div class="metric"><span>循环时间</span><strong id="cycleTime">0.0 <em>s</em></strong></div>
+      <div class="metric"><span>产线节拍</span><strong>18.0 <em>s</em></strong></div>
+    </aside>
+
+    <div class="view-label" id="viewLabel">FRONT VIEW</div>
+    <div class="controls">
+      <button id="pauseBtn" type="button" title="暂停动画">Ⅱ</button>
+      <button id="resetBtn" type="button" title="重置视角">R</button>
+      <button id="viewBtn" type="button" title="切换视角">◇</button>
+    </div>
+
+    <div class="legend">
+      <span><i class="dot safety"></i>防护区</span>
+      <span><i class="dot active"></i>压合区</span>
+    </div>
+
+  </body>
+</html>
